@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Subaru Victoria",
-  "generated_at": "2026-11-18T16:51:24",
-  "vehicle_count": 217,
+  "generated_at": "2026-12-10T07:38:43",
+  "vehicle_count": 216,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -28,6 +28,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Toyota Corolla CE | Automatic | Excellent Economy | One Owner | Island Vehicle | Dealer Serviced",
+      "vin": "2T1BURHE3GC554201",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/d15e497a9a50.html",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 16595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2016 Toyota RAV4 Hybrid Hybrid | Limited | AWD | Island Vehicle | 1 Owner",
       "vin": "JTMDJREV0GD017889",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/66a8cbf47f80.html",
@@ -39,14 +50,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Chevrolet Silverado 1500 LT1 | 4x4 | 5.3L V8 | Canopy | Running Boards | New Tires | New Front Brakes | Low km | No Accidents",
+      "name": "2017 Chevrolet Silverado 1500 LT1 | 4x4 | 5.3L V8 | Canopy | Running Boards | New Tires | New Front Brakes | Low km | No Accidents | Tow Package",
       "vin": "1GCVKREC4HZ137781",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/31a2b96cf691.html",
       "year": 2017,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "used",
-      "price": 26095.0,
+      "price": 24895.0,
       "price_currency": "CAD"
     },
     {
@@ -57,18 +68,18 @@
       "make": "Jeep",
       "model": "Grand Cherokee",
       "condition": "used",
-      "price": 22095.0,
+      "price": 21095.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Ford F-150 Crew Cab XTR | Clean Carfax | Great Condition",
-      "vin": "1FTEW1EP9JKD76153",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/dc49e2dd9a35.html",
+      "name": "2018 Nissan Rogue SL | AWD | One Owner | No Accidents | Island Vehicle | Low Kms | Around View Monitor | Leather | Heated Seats | Sunroof",
+      "vin": "5N1AT2MV1JC782060",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/8411a2a173dd.html",
       "year": 2018,
-      "make": "Ford",
-      "model": "F-150",
+      "make": "Nissan",
+      "model": "Rogue",
       "condition": "used",
-      "price": 28595.0,
+      "price": 18095.0,
       "price_currency": "CAD"
     },
     {
@@ -79,73 +90,62 @@
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "used",
-      "price": 20595.0,
+      "price": 20095.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Subaru Forester Convenience | 84,000 KM | Great Condition",
+      "name": "2019 GMC Sierra 1500 SLT | Premium Plus Package | 4x4 | Trailer Camera Package | Running Boards |",
+      "vin": "1GTU9DED7KZ375084",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/ed940ac2e067.html",
+      "year": 2019,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 35595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Subaru Forester Convenience | AWD | Serviced Here | Low kms | Island Vehicle | EyeSight Package",
       "vin": "JF2SKEGC0KH464816",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/3c1c732f38c0.html",
       "year": 2019,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
+      "price": 25595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Subaru Forester 2.5i | AWD | Ultra Low kms | One Owner | New Tires | Island Vehicle |",
+      "vin": "JF2SKEBC9KH421972",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/5956f9130dab.html",
+      "year": 2019,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
       "price": 26595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Toyota RAV4 Limited | AWD | Low kms |",
-      "vin": "2T3D1RFV5KC004342",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/bd3378912994.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 30595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Mazda CX-5 GS | AWD |  Well Serviced | Crossbars | Sunroof",
+      "name": "2020 Mazda CX-5 GS | AWD |  Well Serviced | New Front Brakes | New Rear Brakes | Crossbars | Sunroof",
       "vin": "JM3KFBCMXL0792283",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/608c32a20f99.html",
       "year": 2020,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 26095.0,
+      "price": 25395.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Lexus UX 250H | Hybrid | Luxury Package | Island Vehicle",
-      "vin": "JTHP9JBH6M2043344",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/db0faa48dbd0.html",
-      "year": 2021,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "used",
-      "price": 30595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Forester Touring AWD | 1 Owner Local | Sold & Serviced Here",
+      "name": "2021 Subaru Forester Touring AWD | 1 Owner | Sold & Serviced Here | Island Vehicle | New Rear Brakes | New 12V Battery",
       "vin": "JF2SKEJC4MH415856",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/2805a96efa5a.html",
       "year": 2021,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 26595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Subaru Forester Limited | AWD | Island Vehicle | One Owner | No Accidents | Sold Here | Low kms | New Tires |",
-      "vin": "JF2SKEUC5MH414498",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/432aef060efe.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 30595.0,
+      "price": 26095.0,
       "price_currency": "CAD"
     },
     {
@@ -156,18 +156,18 @@
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 26595.0,
+      "price": 26095.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford Escape ST-Line Elite | Hybrid | Perfect Island Gas Saver!",
-      "vin": "1FMCU9PZ1PUA57803",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/7eee5a649236.html",
-      "year": 2023,
+      "name": "2022 Ford F-150 XLT | 4x4 | 2.7L V6 Ecoboost | FX4 Package | XLT Sport Package | One Owner | No Accidents | Island Truck",
+      "vin": "1FTEW1EP5NKD62174",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/08df0a38ee8d.html",
+      "year": 2022,
       "make": "Ford",
-      "model": "Escape",
+      "model": "F-150",
       "condition": "used",
-      "price": 29595.0,
+      "price": 40595.0,
       "price_currency": "CAD"
     },
     {
@@ -182,9 +182,40 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru Crosstrek Touring | AWD | 1 Owner | Island Vehicle | Low kms",
-      "vin": "JF2GUADC8R8234481",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/af3b62803a85.html",
+      "name": "2023 Toyota Corolla",
+      "vin": "5YFB4MDE0PP044218",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/ba8c07e80ccd.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used"
+    },
+    {
+      "name": "2024 Mazda CX-90 PHEV GS-L | PHEV | Plug-In Hybrid | Low kms | One Owner | Island Vehicle | 42km Electric Range | Perfect Family Commuter",
+      "vin": "JM3KKCHA4R1171382",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/11436cedc678.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-90 PHEV",
+      "condition": "used",
+      "price": 39595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Convenience | AWD | Low kms | 1 Owner | No Accidents | Sold Here | Certified PreOwned | Finance from 3.99%",
+      "vin": "JF2GUABC5RH340129",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/6ea229b4c940.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 27990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Convenience | AWD | One Owner | Island Vehicle | Sold/Serviced Here | Low kms",
+      "vin": "JF2GUABC8RH356552",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/967198947711.html",
       "year": 2024,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -193,80 +224,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru Crosstrek Convenience | AWD | Low kms | 1 Owner Vehicle",
-      "vin": "JF2GUABC5RH340129",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/6ea229b4c940.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 28595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Crosstrek Convenience | AWD | Lease Return | Winter Tires",
-      "vin": "JF2GUABC9RH381332",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/3667e68745a4.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 26595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Crosstrek One Owner | Clean Carfax | Subaru Certified",
-      "vin": "JF2GUHFC5RH276094",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/0d6bfea594ee.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Crosstrek Subaru Certified | One Owner | Clean Carfax",
-      "vin": "JF2GUHFC6RH359274",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/0a4f2da4e5ac.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "used",
-      "price": 29595.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Impreza Touring | AWD | Sold/Serviced Here | Lease Return | One Owner | Island Vehicle",
-      "vin": "JF1GUAFC9R8362892",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/246402d28c35.html",
-      "year": 2024,
-      "make": "Subaru",
-      "model": "Impreza",
-      "condition": "used",
-      "price": 26095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru WRX AWD | Island Vehicle | Sold Here | Low kms",
+      "name": "2024 Subaru WRX AWD | Island Vehicle | Sold Here | Low kms | One Owner | Island Vehicle | Lease Return | Low Kms",
       "vin": "JF1VBAB60R9812839",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/45b7e3324959.html",
       "year": 2024,
       "make": "Subaru",
       "model": "WRX AWD",
       "condition": "used",
-      "price": 31595.0,
+      "price": 31095.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Subaru WRX RS | AWD | Sold Here | Island Vehicle | Rare Car",
+      "name": "2024 Subaru WRX RS | AWD | Sold Here | Island Vehicle | Serviced Here | Lease Return | Like New",
       "vin": "JF1VBAW63R9806673",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/d91e25a5b8d2.html",
       "year": 2024,
       "make": "Subaru",
       "model": "WRX",
       "condition": "used",
-      "price": 36595.0,
+      "price": 34595.0,
       "price_currency": "CAD"
     },
     {
@@ -277,62 +253,73 @@
       "make": "Nissan",
       "model": "Kicks",
       "condition": "used",
-      "price": 22495.0,
+      "price": 21595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Subaru Crosstrek Wilderness | AWD | Low kms | 1 Owner | No Accidnet",
-      "vin": "4S4GUHU62S3732319",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/861366b8f1eb.html",
+      "name": "2025 Subaru Crosstrek Wilderness | AWD | One Owner | No Accidents | Sold Here | Serviced Here | Certified | Finance from 3.99%",
+      "vin": "4S4GUHU62S3703371",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/986933df048f.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "used",
-      "price": 38395.0,
+      "price": 38595.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Subaru Forester Touring | AWD | Island Vehicle | Sold Here",
+      "name": "2025 Subaru Forester Touring | AWD | Island Vehicle | Sold Here | One Owner | No Accidents | Certified PreOwned | Finance from 3.99%",
       "vin": "JF2SLDDC4SH443351",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/2ad8a36e1363.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 34595.0,
+      "price": 33490.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Subaru Forester Limited | AWD | Sold/Serviced here | Low kms",
+      "name": "2025 Subaru Forester Limited | AWD | Sold/Serviced here | Low kms | Certified Vehicle | Finance from 3.99%",
       "vin": "JF2SLDRC0SH540913",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/bd3355f55bfc.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 37595.0,
+      "price": 36990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Subaru Forester Convenience | AWD | New Rear Brakes | Island Car",
+      "name": "2025 Subaru Forester Convenience | AWD | New Rear Brakes | Island Car | One Owner | No Accidents | Certified PreOwned | Finance from 3.99%",
       "vin": "JF2SLDACXSH454505",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/ab27fc5b88d2.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 33095.0,
+      "price": 31990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Subaru Outback Limited | AWD | Sold/Serviced here | Like New",
-      "vin": "4S4BTDNC0S3193435",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/cbb5a0e46721.html",
+      "name": "2025 Subaru Forester Limited | AWD | One Owner | No Accidents | Island Vehicle | Sold and Serviced Here",
+      "vin": "JF2SLDRC6SH474156",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/e62c9e126dae.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 35990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru Outback Onyx | AWD | One Owner | No Accidents | Island Vehicle | Sold and Serviced Here",
+      "vin": "4S4BTDLC0S3139264",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/d2ff60d5c9ff.html",
       "year": 2025,
       "make": "Subaru",
       "model": "Outback",
       "condition": "used",
-      "price": 41095.0,
+      "price": 35595.0,
       "price_currency": "CAD"
     },
     {
@@ -2071,7 +2058,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 31595.0,
+      "price": 29595.0,
       "price_currency": "CAD"
     },
     {
