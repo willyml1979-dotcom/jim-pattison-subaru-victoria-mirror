@@ -1,6 +1,6 @@
 {
   "dealership": "Jim Pattison Subaru Victoria",
-  "generated_at": "2026-12-10T07:38:43",
+  "generated_at": "2026-12-11T02:22:50",
   "vehicle_count": 216,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -13,7 +13,7 @@
       "make": "Honda",
       "model": "Accord",
       "condition": "used",
-      "price": 15595.0,
+      "price": 14595.0,
       "price_currency": "CAD"
     },
     {
@@ -24,7 +24,7 @@
       "make": "Toyota",
       "model": "Corolla",
       "condition": "used",
-      "price": 16595.0,
+      "price": 16095.0,
       "price_currency": "CAD"
     },
     {
@@ -39,7 +39,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Toyota RAV4 Hybrid Hybrid | Limited | AWD | Island Vehicle | 1 Owner",
+      "name": "2016 Toyota RAV4 Hybrid Hybrid | Limited | AWD | Island Vehicle | 1 Owner | New Tires |",
       "vin": "JTMDJREV0GD017889",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-subaru-victoria-mirror/used/66a8cbf47f80.html",
       "year": 2016,
@@ -178,7 +178,7 @@
       "make": "Toyota",
       "model": "4Runner",
       "condition": "used",
-      "price": 55595.0,
+      "price": 55095.0,
       "price_currency": "CAD"
     },
     {
